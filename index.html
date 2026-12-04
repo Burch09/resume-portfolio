@@ -1,0 +1,279 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Damien Burch | Resume Portfolio</title>
+
+    <!-- External CSS stylesheet -->
+    <link rel="stylesheet" href="styles.css">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- External JavaScript file -->
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <!-- ================= HEADER ================= -->
+    <header class="header">
+
+        <nav class="navbar">
+
+            <h2 class="logo">Damien Burch's Portfolio</h2>
+
+            <!-- Navigation links -->
+            <ul class="nav-links">
+                <li><a href="#about">About</a></li>
+                <li><a href="#experience">Experience</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+
+            <!-- Dark/light mode toggle -->
+            <button id="theme-toggle" class="theme-toggle"
+                    type="button" aria-label="Switch to light mode">
+                ☀️ Light Mode
+            </button>
+
+        </nav>
+
+        <!-- Main introduction -->
+        <div class="hero">
+
+            <h1>Hello, I'm <span>Damien Burch</span></h1>
+
+            <p>
+                Penn State IST Student | Enterprise Technology Integration
+            </p>
+
+            <a href="#contact" class="btn">Get In Touch</a>
+
+        </div>
+
+    </header>
+
+
+    <!-- ================= ABOUT ME ================= -->
+    <section id="about" class="section about">
+
+        <h2 class="section-title">About Me</h2>
+
+        <div class="about-content">
+
+            <!-- Profile picture -->
+            <img
+                src="profile.PNG"
+                alt="Profile picture"
+                class="profile-img"
+            >
+
+            <!-- Personal introduction -->
+            <div class="about-text">
+
+                <h3>A Little About Me</h3>
+
+                <p>
+                    I'm a Penn State student pursuing a degree in
+                    Information Sciences and Technology with a focus
+                    on Enterprise Technology Integration. Through my
+                    experience working as a server at Olde New York,
+                    I've developed strong teamwork and communication
+                    skills while learning to work effectively in a
+                    fast-paced environment. I'm particularly interested
+                    in machine learning and artificial intelligence,
+                    and I'm motivated to continue expanding my technical
+                    knowledge and applying it to real-world challenges.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= EXPERIENCE ================= -->
+    <section id="experience" class="section experience">
+
+        <h2 class="section-title">Experience</h2>
+
+        <div class="experience-list">
+
+            <!-- Current employment -->
+            <div class="experience-item">
+
+                <h3>Server</h3>
+
+                <h4>Olde New York</h4>
+
+                <span class="date">Current Position</span>
+
+                <p>
+                    Work as part of a team in a fast-paced restaurant
+                    environment, developing communication and teamwork
+                    skills through customer service and collaboration
+                    with coworkers.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= SKILLS ================= -->
+    <section id="skills" class="section skills">
+
+        <h2 class="section-title">My Skills</h2>
+
+        <!-- Skills displayed using responsive Flexbox layout -->
+        <div class="skills-grid">
+
+            <div class="skill-card">
+                <h3>Python</h3>
+                <p>75%</p>
+            </div>
+
+            <div class="skill-card">
+                <h3>HTML</h3>
+                <p>80%</p>
+            </div>
+
+            <div class="skill-card">
+                <h3>JavaScript</h3>
+                <p>70%</p>
+            </div>
+
+            <div class="skill-card">
+                <h3>Git</h3>
+                <p>65%</p>
+            </div>
+
+            <div class="skill-card">
+                <h3>Teamwork</h3>
+                <p>85%</p>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= PROJECTS ================= -->
+    <section id="projects" class="section projects">
+
+        <h2 class="section-title">My Projects</h2>
+
+        <div class="project-container">
+
+            <!-- Project 1: Web Storefront -->
+            <div class="project-card">
+
+                <div class="project-icon">01</div>
+
+                <h3>Web Storefront</h3>
+
+                <p>
+                    Built a functional web storefront for IST 256 using HTML,
+                    CSS, and JavaScript, with database integration through
+                    MongoDB Atlas. The project connected a front-end interface
+                    to a cloud database to store and retrieve site data.
+                </p>
+
+                <a href="#" class="project-link">View Project →</a>
+
+            </div>
+
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= CONTACT ================= -->
+    <section id="contact" class="section contact">
+
+        <h2 class="section-title">Get In Touch</h2>
+
+        <p class="contact-description">
+            Have a question or opportunity? I'd love to hear from you!
+        </p>
+        <p class="contact-description">
+       Or email me directly:
+      <a href="mailto:djb7385@psu.edu">djb7385@psu.edu</a>
+        </p>
+
+        <!-- Contact form with JavaScript validation -->
+        <form id="contact-form" class="contact-form" novalidate>
+
+            <input
+                type="text"
+                id="name"
+                name="name"
+                placeholder="Your Name"
+                aria-label="Your Name"
+                required
+            >
+
+            <input
+                type="email"
+                id="email"
+                name="email"
+                placeholder="Your Email"
+                aria-label="Your Email"
+                required
+            >
+
+            <input
+                type="text"
+                id="subject"
+                name="subject"
+                placeholder="Subject"
+                aria-label="Subject"
+            >
+
+            <textarea
+                id="message"
+                name="message"
+                placeholder="Write your message..."
+                rows="6"
+                aria-label="Your Message"
+                required
+            ></textarea>
+
+            <button type="submit" class="btn">
+                Send Message
+            </button>
+
+        </form>
+
+        <!-- Validation errors and success messages -->
+        <div
+            id="form-error"
+            class="form-feedback"
+            role="alert"
+            aria-live="polite">
+        </div>
+
+    </section>
+
+
+    <!-- ================= FOOTER ================= -->
+    <footer class="footer">
+
+        <p>&copy; 2026 Damien Burch. All Rights Reserved.</p>
+
+    </footer>
+
+</body>
+</html>
